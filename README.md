@@ -1,6 +1,6 @@
 # Medic App
 
-A hyperlocal medicine app for India. A user opens the app, sees licensed medical stores within **10 km**, finds the medicine they need, and gets it delivered.
+A fast medicine delivery app for India (like Blinkit, but for medicines). A user opens the app, sees licensed medical stores nearby, finds the medicine they need, and gets it delivered in under 30 minutes.
 
 > **Not legal advice.** These notes are planning material. Have a lawyer who knows Indian pharmacy law review the final setup before launch.
 
@@ -22,6 +22,14 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 3. [Delivery without our own logistics](docs/03_DELIVERY.md)
 4. [Telemedicine partners with APIs](docs/04_TELEMEDICINE_PARTNERS.md)
 5. [Making it work: product, MVP and launch plan](docs/05_PRODUCT_AND_LAUNCH.md)
+6. [Competitors: who already delivers medicines fast](docs/06_COMPETITORS.md)
+7. [Business model: can we make a profit?](docs/07_BUSINESS_MODEL.md)
+
+## Key findings so far
+
+- **Fast medicine delivery already exists** (Zepto, Blinkit, Apollo, Plazza...), but only in parts of big cities. Smaller cities and night delivery are open.
+- **10 km can't be 10 minutes.** Promise under 30 minutes from stores within ~3 km; use 10 km only as a backup.
+- **Profit comes from monthly medicines, generics and ads**, not small urgent orders. Break-even ≈ 500 orders/day in one city (estimate).
 
 ## Status
 
