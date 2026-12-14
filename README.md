@@ -28,6 +28,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 9. [Medicines we will NOT sell](docs/09_BLOCKED_MEDICINES.md)
 10. [Verdict + 30-day test before building](docs/10_VERDICT_AND_VALIDATION.md)
 11. [Cost estimate](docs/11_COST_ESTIMATE.md)
+12. [App flows: customer, store, doctor, delivery, admin (diagrams)](docs/12_APP_FLOWS.md)
 
 ## Key findings so far
 
