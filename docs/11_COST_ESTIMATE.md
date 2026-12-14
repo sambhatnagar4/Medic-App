@@ -2,7 +2,33 @@
 
 > **Rough estimates** (Dec 2026, Indian rates). Get real quotes before deciding. Founders' own salaries are not included.
 
-## Bootstrapped plan: we build it ourselves (RECOMMENDED)
+## Our actual plan (Dec 2026)
+
+We are engineers: **we build the app and the pharmacy software ourselves, do the ground work ourselves, and have legal help in the family.** So building, onboarding and legal cost us **time, not money**.
+
+| One-time | Cost |
+|---|---|
+| Company registration (Pvt Ltd online) | ₹7–15k |
+| Google Play account | ≈ ₹2k |
+| Posters, QR codes, store stickers | ₹5–10k |
+| **Total** | **≈ ₹15–25k** |
+
+| Per month | Cost |
+|---|---|
+| Servers, maps, OTP (free tiers at first) | ₹0–2k |
+| AI coding tool, domain | ≈ ₹2–3k |
+| Local marketing, launch discounts | ₹3–10k |
+| **Total** | **≈ ₹5–15k / month** |
+
+**First year: ≈ ₹1–2 lakh in cash.** Delivery, doctor calls and payment fees are paid per order from order income.
+
+**Legal note:** make sure the family lawyer checks the plan against pharmacy law specifically (Drugs and Cosmetics Act and Rules, NDPS Act, Telemedicine Guidelines 2020, DPDP Act, IT Rules 2021, E-Commerce Rules 2020). If they don't practise in this area, a one-time ₹15–30k review by a pharma lawyer is still worth it.
+
+**The real cost is time:** expect about **3–4 months** to build the MVP and **1–2 months** to sign up the first 30–50 stores.
+
+---
+
+## Bootstrapped plan: we build it ourselves
 
 The bigger numbers further down are mostly **salaries** for hired developers, operations and support staff. If the founders build the app themselves (with AI coding tools) and do store onboarding and support themselves, the cost drops to almost nothing.
 

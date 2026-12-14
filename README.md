@@ -39,6 +39,10 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 - **Verdict:** real problem, worth building only in a focused way (tier 2 city, night, monthly medicines). Run a 30-day WhatsApp pilot before building the app.
 - **Cost (estimate):** if we build it ourselves on free tiers, **≈ ₹30–60k to start + ₹5–15k / month (≈ ₹1.5–2.5 lakh first year)**. Hiring a team costs far more; only do that after orders prove the idea.
 
+## Team
+
+Founders are engineers: we build the app and the pharmacy software ourselves, do the ground work (store onboarding) ourselves, and have legal help in the family. Cash needed in year one ≈ ₹1–2 lakh ([11](docs/11_COST_ESTIMATE.md)).
+
 ## Status
 
 Planning stage (Dec 2026). No code yet.
