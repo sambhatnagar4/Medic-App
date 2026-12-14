@@ -26,6 +26,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 7. [Business model: can we make a profit?](docs/07_BUSINESS_MODEL.md)
 8. [Free inventory / billing software for stores](docs/08_STORE_INVENTORY_SOFTWARE.md)
 9. [Medicines we will NOT sell](docs/09_BLOCKED_MEDICINES.md)
+10. [Verdict + 30-day test before building](docs/10_VERDICT_AND_VALIDATION.md)
 
 ## Key findings so far
 
@@ -34,6 +35,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 - **Profit comes from monthly medicines, generics and ads**, not small urgent orders. Break-even ≈ 500 orders/day in one city (estimate).
 - **Live stock:** free billing app for stores with no software, a sync tool for Marg users, and "request and confirm" for the rest. Never force stores to switch.
 - **Blocked medicines:** Schedule X, NDPS narcotics/psychotropics (e.g. alprazolam, codeine, tramadol), banned FDCs, samples/expired: never sold. Abortion pills, chemo, steroids: not at first.
+- **Verdict:** real problem, worth building only in a focused way (tier 2 city, night, monthly medicines). Run a 30-day WhatsApp pilot before building the app.
 
 ## Status
 
