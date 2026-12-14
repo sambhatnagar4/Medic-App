@@ -24,12 +24,14 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 5. [Making it work: product, MVP and launch plan](docs/05_PRODUCT_AND_LAUNCH.md)
 6. [Competitors: who already delivers medicines fast](docs/06_COMPETITORS.md)
 7. [Business model: can we make a profit?](docs/07_BUSINESS_MODEL.md)
+8. [Free inventory / billing software for stores](docs/08_STORE_INVENTORY_SOFTWARE.md)
 
 ## Key findings so far
 
 - **Fast medicine delivery already exists** (Zepto, Blinkit, Apollo, Plazza...), but only in parts of big cities. Smaller cities and night delivery are open.
 - **10 km can't be 10 minutes.** Promise under 30 minutes from stores within ~3 km; use 10 km only as a backup.
 - **Profit comes from monthly medicines, generics and ads**, not small urgent orders. Break-even ≈ 500 orders/day in one city (estimate).
+- **Live stock:** free billing app for stores with no software, a sync tool for Marg users, and "request and confirm" for the rest. Never force stores to switch.
 
 ## Status
 
