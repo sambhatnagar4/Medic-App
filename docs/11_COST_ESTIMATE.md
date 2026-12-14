@@ -2,6 +2,42 @@
 
 > **Rough estimates** (Dec 2026, Indian rates). Get real quotes before deciding. Founders' own salaries are not included.
 
+## Bootstrapped plan: we build it ourselves (RECOMMENDED)
+
+The bigger numbers further down are mostly **salaries** for hired developers, operations and support staff. If the founders build the app themselves (with AI coding tools) and do store onboarding and support themselves, the cost drops to almost nothing.
+
+### One-time
+
+| Item | Cost |
+|---|---|
+| Company registration (Pvt Ltd online; or start as LLP / proprietorship) | ₹7–15k |
+| Lawyer: one review of our terms, privacy policy and store agreement (we draft, they check) | ₹15–30k |
+| Google Play account (Android first; skip iPhone at the start) | ≈ ₹2k |
+| Posters, QR codes for the first stores | ₹5–10k |
+| **Total** | **≈ ₹30–60k** |
+
+### Per month
+
+| Item | Cost |
+|---|---|
+| Servers: Firebase / Supabase free tier | ₹0–2k |
+| Maps: Ola Maps / MapmyIndia free tier | ₹0 |
+| Login OTP: Firebase phone auth free tier | ₹0 |
+| Payments: Razorpay (no setup fee; ~2% per order, paid from order income) | ₹0 fixed |
+| AI coding tool subscription | ≈ ₹2k |
+| Domain + small marketing | ₹3–10k |
+| Delivery: store's own delivery boy (paid per order from order income) | ₹0 fixed |
+| Doctor calls: paid per call from order income | ₹0 fixed |
+| **Total** | **≈ ₹5–15k / month** |
+
+### First year total: **≈ ₹1.5–2.5 lakh**
+
+Hire people (the plans below) only after orders prove the idea works.
+
+---
+
+## Older estimates: if we hire people
+
 ## Stage 0: 30-day test (before building anything)
 See [10](10_VERDICT_AND_VALIDATION.md).
 

@@ -37,7 +37,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 - **Live stock:** free billing app for stores with no software, a sync tool for Marg users, and "request and confirm" for the rest. Never force stores to switch.
 - **Blocked medicines:** Schedule X, NDPS narcotics/psychotropics (e.g. alprazolam, codeine, tramadol), banned FDCs, samples/expired: never sold. Abortion pills, chemo, steroids: not at first.
 - **Verdict:** real problem, worth building only in a focused way (tier 2 city, night, monthly medicines). Run a 30-day WhatsApp pilot before building the app.
-- **Cost (estimate):** test ₹20–40k; legal ₹1–2 lakh; MVP ₹4–8 lakh; first year in one city ₹20–30 lakh (lean) to ₹60 lakh–1 crore (proper team).
+- **Cost (estimate):** if we build it ourselves on free tiers, **≈ ₹30–60k to start + ₹5–15k / month (≈ ₹1.5–2.5 lakh first year)**. Hiring a team costs far more; only do that after orders prove the idea.
 
 ## Status
 
