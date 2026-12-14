@@ -27,6 +27,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 8. [Free inventory / billing software for stores](docs/08_STORE_INVENTORY_SOFTWARE.md)
 9. [Medicines we will NOT sell](docs/09_BLOCKED_MEDICINES.md)
 10. [Verdict + 30-day test before building](docs/10_VERDICT_AND_VALIDATION.md)
+11. [Cost estimate](docs/11_COST_ESTIMATE.md)
 
 ## Key findings so far
 
@@ -36,6 +37,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 - **Live stock:** free billing app for stores with no software, a sync tool for Marg users, and "request and confirm" for the rest. Never force stores to switch.
 - **Blocked medicines:** Schedule X, NDPS narcotics/psychotropics (e.g. alprazolam, codeine, tramadol), banned FDCs, samples/expired: never sold. Abortion pills, chemo, steroids: not at first.
 - **Verdict:** real problem, worth building only in a focused way (tier 2 city, night, monthly medicines). Run a 30-day WhatsApp pilot before building the app.
+- **Cost (estimate):** test ₹20–40k; legal ₹1–2 lakh; MVP ₹4–8 lakh; first year in one city ₹20–30 lakh (lean) to ₹60 lakh–1 crore (proper team).
 
 ## Status
 
