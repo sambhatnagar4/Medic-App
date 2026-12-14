@@ -25,6 +25,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 6. [Competitors: who already delivers medicines fast](docs/06_COMPETITORS.md)
 7. [Business model: can we make a profit?](docs/07_BUSINESS_MODEL.md)
 8. [Free inventory / billing software for stores](docs/08_STORE_INVENTORY_SOFTWARE.md)
+9. [Medicines we will NOT sell](docs/09_BLOCKED_MEDICINES.md)
 
 ## Key findings so far
 
@@ -32,6 +33,7 @@ We are a **marketplace**, not a pharmacy. Local licensed stores sell and dispens
 - **10 km can't be 10 minutes.** Promise under 30 minutes from stores within ~3 km; use 10 km only as a backup.
 - **Profit comes from monthly medicines, generics and ads**, not small urgent orders. Break-even ≈ 500 orders/day in one city (estimate).
 - **Live stock:** free billing app for stores with no software, a sync tool for Marg users, and "request and confirm" for the rest. Never force stores to switch.
+- **Blocked medicines:** Schedule X, NDPS narcotics/psychotropics (e.g. alprazolam, codeine, tramadol), banned FDCs, samples/expired: never sold. Abortion pills, chemo, steroids: not at first.
 
 ## Status
 
